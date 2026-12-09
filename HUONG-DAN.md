@@ -4,7 +4,7 @@ Dành cho đội Marketing 3Độ: MM, Content Marketing, Content Creator, thự
 
 ## 1. Cài đặt (một lần, khoảng 15 phút)
 
-Cần: app Claude bản desktop có tab Code, máy Windows 10/11 hoặc Mac, ổ trống ít nhất 5GB, tài khoản GitHub đã được mời vào repo này.
+Cần: app Claude bản desktop có tab Code, máy Windows 10/11 hoặc Mac, ổ trống ít nhất 5GB. Repo công khai nên không cần được mời.
 
 1. Cài Python bản mới ở python.org. Windows nhớ tích "Add python.exe to PATH". Khởi động lại Claude.
 2. Trong Claude, tab **Code**, mở mục **Plugins**, thêm marketplace `nguyendoantung-web/video-3do`, cài plugin **video-3do**.

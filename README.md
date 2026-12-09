@@ -40,4 +40,4 @@ docs/               chuẩn thương hiệu, quy trình, nhật ký lỗi
 
 Cách tổ chức plugin (skill theo từng bước, điểm dừng duyệt, agent soát riêng) học từ plugin video-edit của Run By Linh. Toàn bộ quy trình, script và chuẩn thương hiệu trong repo này là của 3Độ, không chép mã hay nội dung của repo đó.
 
-Repo nội bộ, chỉ thành viên được mời mới cài được.
+Repo công khai để mọi người xem và học cách 3Độ dựng quy trình video bằng Claude Code. Logo và nhận diện 3Độ thuộc về 3Độ Agency, dùng cho thương hiệu của mình thì thay bằng logo và chuẩn của mình.
