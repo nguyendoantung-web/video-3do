@@ -1,0 +1,75 @@
+{
+  "title": "Video nhiều view mà không ra khách",
+  "tru_cot": "Xây kênh video ngắn",
+  "dich_vu_dan": "Quản trị page, chạy và tối ưu Facebook Ads",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+23%",
+  "pitch": "-2Hz",
+  "ngay": "2026-12-08",
+  "ten_file": "Video nhiều view không ra khách",
+  "beats": [
+    {
+      "say": "Video ngắn cả trăm nghìn view, mà inbox vẫn im re.",
+      "head": ["Trăm nghìn view", "inbox vẫn im re"],
+      "vis": {"type": "compare", "left": {"title": "Lượt xem", "value": "Rất nhiều"}, "right": {"title": "Tin nhắn", "value": "Gần như không"}}
+    },
+    {
+      "say": "Page khác ít view hơn, ngày nào cũng có khách hỏi giá.",
+      "head": ["Ít view hơn", "mà khách hỏi đều"],
+      "vis": {"type": "compare", "left": {"title": "Page nhiều view", "value": "Ít khách"}, "right": {"title": "Page ít view", "value": "Khách hỏi đều"}}
+    },
+    {
+      "say": "Khác nhau nằm ở ba bước: giữ người xem, lọc đúng người, và mời hành động.",
+      "head": ["Khác nhau", "nằm ở 3 bước"],
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"]}
+    },
+    {
+      "say": "Bước một, giữ. Ba giây đầu phải chạm ngay vào nỗi đau của khách.",
+      "head": ["Bước 1", "giữ được người xem?"],
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"], "active": 0,
+              "label": "3 giây đầu", "value": "nói nỗi đau", "tag": "Bỏ màn chào hỏi"}
+    },
+    {
+      "say": "Mở bằng lời chào dài, người ta lướt qua trước khi Sếp kịp vào ý.",
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"], "active": 0,
+              "label": "Chào hỏi dài", "value": "bị lướt", "warn": "Mất người xem"}
+    },
+    {
+      "say": "Bước hai, lọc. Nói đúng chuyện của chủ shop thì chủ shop mới ở lại.",
+      "head": ["Bước 2", "ai đang ở lại xem?"],
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"], "active": 1,
+              "label": "Nội dung chọn", "value": "đúng tệp", "tag": "Nói chuyện của khách"}
+    },
+    {
+      "say": "View đến từ người chỉ tò mò thì càng nhiều, càng tốn công trả lời.",
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"], "active": 1,
+              "label": "View tò mò", "value": "không mua", "warn": "Đừng ham view rộng"}
+    },
+    {
+      "say": "Bước ba, mời. Cuối video phải nói rõ khách cần làm gì tiếp theo.",
+      "head": ["Bước 3", "khách biết làm gì tiếp?"],
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"], "active": 2,
+              "label": "Cuối video", "value": "một lời mời rõ", "tag": "Nhắn tin nhận tài liệu"}
+    },
+    {
+      "say": "Video nào giữ người xem tốt nhất, lúc đó mới đem chạy quảng cáo tin nhắn.",
+      "head": ["Video giữ chân tốt", "mới đem chạy ads"],
+      "vis": {"type": "split", "chip": "Tỷ lệ xem hết", "left": "Thấp: sửa lại 3 giây đầu", "right": "Cao: chạy tin nhắn"}
+    },
+    {
+      "say": "Vì tiền quảng cáo chỉ khuếch đại thứ đã chứng minh được là tốt.",
+      "head": ["Quảng cáo", "chỉ khuếch đại cái tốt"],
+      "vis": {"type": "gauge", "top": "Hiệu quả", "text": "Ads chỉ *khuếch đại* nội dung đã *giữ chân* được", "from": 0.2, "level": 0.85}
+    },
+    {
+      "say": "Nên đừng hỏi làm sao thêm view, hãy hỏi người xem đang rơi ở bước nào.",
+      "head": ["Đừng hỏi thêm view", "hỏi: rơi ở bước nào?"],
+      "vis": {"type": "list", "items": ["Giữ người xem", "Lọc đúng người", "Mời hành động"], "ring": true, "warn": "Rơi ở bước nào?", "warn_at": 0.55}
+    },
+    {
+      "say": "Sếp muốn kênh video ra khách, nhắn tin cho Ba Độ tư vấn nhé.",
+      "head": ["Muốn kênh ra khách?", "nhắn tin Ba Độ tư vấn"],
+      "vis": {"type": "cta"}
+    }
+  ]
+}

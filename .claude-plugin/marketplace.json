@@ -1,0 +1,13 @@
+{
+  "name": "3do-agency",
+  "owner": {"name": "3Độ Agency"},
+  "metadata": {"description": "Công cụ AI nội bộ của 3Độ Agency cho đội Marketing"},
+  "plugins": [
+    {
+      "name": "video-3do",
+      "source": "./",
+      "description": "Dựng video dọc 9:16 theo chuẩn 3Độ: video kiến thức đồ hoạ, video AI Bố dặn con gái, video Founder quay thật.",
+      "version": "1.0.0"
+    }
+  ]
+}
